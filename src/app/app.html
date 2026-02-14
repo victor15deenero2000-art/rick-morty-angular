@@ -1,0 +1,16 @@
+<div style="text-align: center; font-family: Arial, sans-serif;">
+  <h1>Rick and Morty - Mi Proyecto</h1>
+
+  <h2 *ngIf="cargando">Cargando personajes... por favor espera...</h2>
+
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+    
+    <div *ngFor="let p of personajes" style="border: 2px solid #333; border-radius: 10px; width: 200px; padding: 10px; background-color: #f9f9f9;">
+      <img [src]="p.image" style="width: 100%; border-radius: 5px;">
+      <h3 style="font-size: 1.1em;">{{ p.name }}</h3>
+      <p><b>Estado:</b> {{ p.status }}</p>
+      <p><b>Especie:</b> {{ p.species }}</p>
+    </div>
+
+  </div>
+</div>
